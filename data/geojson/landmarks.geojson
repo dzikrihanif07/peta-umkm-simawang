@@ -1,0 +1,374 @@
+{
+    "type":  "FeatureCollection",
+    "name":  "landmarks",
+    "features":  [
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-001",
+                                            "nama_tempat":  "Kantor Wali Nagari Simawang",
+                                            "kelompok":  "Pemerintahan",
+                                            "jorong":  "Koto Gadang",
+                                            "keterangan_singkat":  "Pusat administrasi dan pelayanan pemerintahan Nagari Simawang",
+                                            "alamat_patokan":  "Jl. Utama Nagari Simawang, Jorong Koto Gadang",
+                                            "latitude":  -0.5608,
+                                            "longitude":  100.5691,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56080,100.56910",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5691,
+                                                              -0.5608
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-002",
+                                            "nama_tempat":  "Balai Kerapatan Adat Nagari (KAN) Simawang",
+                                            "kelompok":  "Pemerintahan",
+                                            "jorong":  "Koto Gadang",
+                                            "keterangan_singkat":  "Lembaga adat dan musyawarah niniak mamak nagari",
+                                            "alamat_patokan":  "Kompleks Balai Nagari, Jorong Koto Gadang",
+                                            "latitude":  -0.56125,
+                                            "longitude":  100.5678,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56125,100.56780",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5678,
+                                                              -0.56125
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-003",
+                                            "nama_tempat":  "Pasar Ombilin",
+                                            "kelompok":  "Ekonomi",
+                                            "jorong":  "Ombilin",
+                                            "keterangan_singkat":  "Pusat ekonomi dan perdagangan tepian Danau Singkarak",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok, Jorong Ombilin",
+                                            "latitude":  -0.55965,
+                                            "longitude":  100.55195,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55965,100.55195",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.55195,
+                                                              -0.55965
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-004",
+                                            "nama_tempat":  "Masjid Raya Simawang (Masjid Jami')",
+                                            "kelompok":  "Ibadah",
+                                            "jorong":  "Koto Gadang",
+                                            "keterangan_singkat":  "Masjid bersejarah (1910) dan pusat ibadah utama nagari",
+                                            "alamat_patokan":  "Pusat Jorong Koto Gadang, dekat Kantor Wali Nagari",
+                                            "latitude":  -0.5621,
+                                            "longitude":  100.5708,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56210,100.57080",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5708,
+                                                              -0.5621
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-005",
+                                            "nama_tempat":  "Masjid Raya Jihad",
+                                            "kelompok":  "Ibadah",
+                                            "jorong":  "Ombilin",
+                                            "keterangan_singkat":  "Masjid utama koridor Pasar Ombilin & tepian danau",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok, Jorong Ombilin",
+                                            "latitude":  -0.5609,
+                                            "longitude":  100.5529,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56090,100.55290",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5529,
+                                                              -0.5609
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-006",
+                                            "nama_tempat":  "Masjid Amaliyah",
+                                            "kelompok":  "Ibadah",
+                                            "jorong":  "Baduih",
+                                            "keterangan_singkat":  "Masjid utama warga Jorong Baduih",
+                                            "alamat_patokan":  "Jl. Poros Jorong Baduih",
+                                            "latitude":  -0.5479,
+                                            "longitude":  100.5814,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.54790,100.58140",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5814,
+                                                              -0.5479
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-007",
+                                            "nama_tempat":  "Masjid Nurul Yaqin",
+                                            "kelompok":  "Ibadah",
+                                            "jorong":  "Darek",
+                                            "keterangan_singkat":  "Masjid utama warga Jorong Darek",
+                                            "alamat_patokan":  "Jl. Utama Jorong Darek",
+                                            "latitude":  -0.5648,
+                                            "longitude":  100.5754,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56480,100.57540",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5754,
+                                                              -0.5648
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-008",
+                                            "nama_tempat":  "Mushalla Luak Payo",
+                                            "kelompok":  "Ibadah",
+                                            "jorong":  "Pincuran Gadang",
+                                            "keterangan_singkat":  "Mushalla utama dan tempat pengajian Jorong Pincuran Gadang",
+                                            "alamat_patokan":  "Jorong Pincuran Gadang, dekat simpang surau",
+                                            "latitude":  -0.5681,
+                                            "longitude":  100.5582,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56810,100.55820",
+                                            "tampil_di_a0":  "Tidak",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5582,
+                                                              -0.5681
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-009",
+                                            "nama_tempat":  "Situs Megalit / Menhir Simawang",
+                                            "kelompok":  "Sejarah & Budaya",
+                                            "jorong":  "Batulimbak",
+                                            "keterangan_singkat":  "Cagar Budaya Nasional peninggalan tradisi megalitik",
+                                            "alamat_patokan":  "Kawasan perbukitan Jorong Batulimbak",
+                                            "latitude":  -0.5914,
+                                            "longitude":  100.5742,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.59140,100.57420",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5742,
+                                                              -0.5914
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-010",
+                                            "nama_tempat":  "Prasasti Ombilin",
+                                            "kelompok":  "Sejarah & Budaya",
+                                            "jorong":  "Ombilin",
+                                            "keterangan_singkat":  "Situs bersejarah terkait kawasan Ombilin & tepian Singkarak",
+                                            "alamat_patokan":  "Sekitar Jembatan dan aliran Batang Ombilin",
+                                            "latitude":  -0.5586,
+                                            "longitude":  100.5579,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55860,100.55790",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5579,
+                                                              -0.5586
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-011",
+                                            "nama_tempat":  "Makam Siti Jamilah",
+                                            "kelompok":  "Sejarah & Budaya",
+                                            "jorong":  "Padang Data",
+                                            "keterangan_singkat":  "Situs ziarah dan cagar sejarah lokal Nagari Simawang",
+                                            "alamat_patokan":  "Jorong Padang Data, tepi jalan perbukitan",
+                                            "latitude":  -0.5484,
+                                            "longitude":  100.5639,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.54840,100.56390",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5639,
+                                                              -0.5484
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-012",
+                                            "nama_tempat":  "Kincia Kamba Tigo",
+                                            "kelompok":  "Sejarah & Budaya",
+                                            "jorong":  "Piliang Bendang",
+                                            "keterangan_singkat":  "Warisan teknologi tradisional kincir air kembar tiga",
+                                            "alamat_patokan":  "Aliran anak sungai Jorong Piliang Bendang",
+                                            "latitude":  -0.5731,
+                                            "longitude":  100.5749,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.57310,100.57490",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5749,
+                                                              -0.5731
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-013",
+                                            "nama_tempat":  "Pustu Simawang",
+                                            "kelompok":  "Layanan Dasar",
+                                            "jorong":  "Koto Gadang",
+                                            "keterangan_singkat":  "Puskesmas Pembantu pelayanan kesehatan masyarakat nagari",
+                                            "alamat_patokan":  "Jl. Nagari Koto Gadang, dekat Kantor Wali Nagari",
+                                            "latitude":  -0.5628,
+                                            "longitude":  100.5717,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56280,100.57170",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5717,
+                                                              -0.5628
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-014",
+                                            "nama_tempat":  "SDN 01 Simawang",
+                                            "kelompok":  "Layanan Dasar",
+                                            "jorong":  "Ombilin",
+                                            "keterangan_singkat":  "Sekolah dasar negeri koridor Ombilin",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok, Jorong Ombilin",
+                                            "latitude":  -0.5623,
+                                            "longitude":  100.5554,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56230,100.55540",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5554,
+                                                              -0.5623
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-015",
+                                            "nama_tempat":  "SDN 08 Simawang",
+                                            "kelompok":  "Layanan Dasar",
+                                            "jorong":  "Batulimbak",
+                                            "keterangan_singkat":  "Sekolah dasar negeri melayani wilayah perbukitan selatan",
+                                            "alamat_patokan":  "Jalan nagari Jorong Batulimbak",
+                                            "latitude":  -0.5936,
+                                            "longitude":  100.5712,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.59360,100.57120",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5712,
+                                                              -0.5936
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "LM-016",
+                                            "nama_tempat":  "SMPN Satu Atap Simawang",
+                                            "kelompok":  "Layanan Dasar",
+                                            "jorong":  "Padang Data",
+                                            "keterangan_singkat":  "Sekolah menengah pertama negeri Nagari Simawang",
+                                            "alamat_patokan":  "Jl. Nagari Jorong Padang Data",
+                                            "latitude":  -0.5521,
+                                            "longitude":  100.5612,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55210,100.56120",
+                                            "tampil_di_a0":  "Ya",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5612,
+                                                              -0.5521
+                                                          ]
+                                      }
+                     }
+                 ]
+}

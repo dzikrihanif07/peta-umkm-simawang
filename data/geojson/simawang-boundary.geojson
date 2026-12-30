@@ -1,0 +1,360 @@
+{
+  "type": "FeatureCollection",
+  "name": "simawang-boundary",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "nagari_boundary",
+        "nama": "Nagari Simawang",
+        "kecamatan": "Rambatan",
+        "kabupaten": "Tanah Datar",
+        "provinsi": "Sumatera Barat",
+        "batas_utara": "Nagari Balimbing",
+        "batas_selatan": "Nagari Kacang",
+        "batas_barat": "Nagari III Koto / Danau Singkarak",
+        "batas_timur": "Nagari Bukit Kandung",
+        "sumber_batas": "Georeferensi referensi Google Earth & acuan OSM (Batang Ombilin, Danau Singkarak, Simawang, Bukik Kanduang, Kacang)",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [100.56850, -0.53450],
+            [100.57850, -0.53720],
+            [100.58800, -0.53880],
+            [100.59350, -0.54350],
+            [100.59900, -0.54680],
+            [100.60680, -0.55280],
+            [100.59980, -0.55960],
+            [100.59520, -0.56550],
+            [100.59200, -0.57400],
+            [100.58780, -0.58450],
+            [100.58350, -0.59450],
+            [100.57850, -0.60480],
+            [100.57450, -0.61180],
+            [100.57310, -0.60766],
+            [100.57271, -0.60306],
+            [100.56885, -0.59967],
+            [100.56813, -0.59617],
+            [100.56723, -0.59228],
+            [100.56562, -0.58758],
+            [100.56387, -0.58487],
+            [100.56129, -0.58148],
+            [100.55972, -0.57584],
+            [100.55825, -0.57442],
+            [100.55633, -0.57132],
+            [100.55351, -0.56920],
+            [100.55338, -0.56713],
+            [100.55382, -0.56398],
+            [100.55136, -0.56252],
+            [100.55025, -0.56124],
+            [100.54884, -0.55907],
+            [100.54665, -0.55764],
+            [100.54580, -0.55650],
+            [100.55220, -0.54950],
+            [100.55850, -0.54150],
+            [100.56250, -0.53680],
+            [100.56850, -0.53450]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "waterbody",
+        "subtype": "lake",
+        "nama": "Danau Singkarak",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [100.51500, -0.62200],
+            [100.51800, -0.58800],
+            [100.52000, -0.55600],
+            [100.52603, -0.54565],
+            [100.52799, -0.54648],
+            [100.53042, -0.54857],
+            [100.53486, -0.54993],
+            [100.53938, -0.55219],
+            [100.54392, -0.55424],
+            [100.54665, -0.55764],
+            [100.54884, -0.55907],
+            [100.55025, -0.56124],
+            [100.55136, -0.56252],
+            [100.55382, -0.56398],
+            [100.55338, -0.56713],
+            [100.55351, -0.56920],
+            [100.55633, -0.57132],
+            [100.55825, -0.57442],
+            [100.55972, -0.57584],
+            [100.56129, -0.58148],
+            [100.56387, -0.58487],
+            [100.56562, -0.58758],
+            [100.56723, -0.59228],
+            [100.56813, -0.59617],
+            [100.56885, -0.59967],
+            [100.57271, -0.60306],
+            [100.57310, -0.60766],
+            [100.57382, -0.61578],
+            [100.57612, -0.62192],
+            [100.51500, -0.62200]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "waterbody",
+        "subtype": "river",
+        "nama": "Batang Ombilin",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.55047, -0.56084],
+          [100.55461, -0.56143],
+          [100.55620, -0.56020],
+          [100.55828, -0.55909],
+          [100.56028, -0.55870],
+          [100.56240, -0.55788],
+          [100.56434, -0.55657],
+          [100.56655, -0.55552],
+          [100.56706, -0.55314],
+          [100.56953, -0.55231],
+          [100.57226, -0.55237],
+          [100.57460, -0.55262],
+          [100.57588, -0.55035],
+          [100.57790, -0.54944],
+          [100.58144, -0.55087],
+          [100.58343, -0.55089],
+          [100.58508, -0.55259],
+          [100.58822, -0.55333],
+          [100.58924, -0.55496],
+          [100.59114, -0.55257],
+          [100.59352, -0.55322],
+          [100.59588, -0.55275],
+          [100.59896, -0.55221],
+          [100.60117, -0.55416],
+          [100.60322, -0.55439],
+          [100.60527, -0.55348],
+          [100.60617, -0.55235],
+          [100.60765, -0.55313],
+          [100.60969, -0.55700],
+          [100.61275, -0.56106],
+          [100.61654, -0.55927]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "main_road",
+        "kelas": "jalan_nasional",
+        "nama": "Jl. Padang Panjang–Solok",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.52578, -0.54517],
+          [100.53289, -0.54797],
+          [100.53782, -0.55058],
+          [100.54317, -0.55332],
+          [100.54676, -0.55691],
+          [100.55065, -0.56040],
+          [100.55091, -0.56124],
+          [100.55426, -0.56440],
+          [100.55372, -0.56740],
+          [100.55768, -0.57283],
+          [100.55993, -0.57600],
+          [100.56094, -0.58032],
+          [100.56507, -0.58685],
+          [100.56699, -0.59008],
+          [100.56785, -0.59343],
+          [100.56817, -0.59565],
+          [100.56905, -0.59973],
+          [100.57136, -0.60190],
+          [100.57215, -0.60218],
+          [100.57386, -0.60954],
+          [100.57404, -0.61515]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "main_road",
+        "kelas": "jalan_nagari",
+        "nama": "Jl. Poros Nagari (Ombilin–Koto Gadang–Darek–Bukit Kandung)",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.55102, -0.56158],
+          [100.55650, -0.56190],
+          [100.56320, -0.56120],
+          [100.56868, -0.56044],
+          [100.57107, -0.56235],
+          [100.57412, -0.56431],
+          [100.57650, -0.56720],
+          [100.58550, -0.57020],
+          [100.59380, -0.57240],
+          [100.60006, -0.57460]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "main_road",
+        "kelas": "jalan_nagari",
+        "nama": "Jl. Akses Utara (Ombilin–Padang Data–Baduih)",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.55061, -0.56032],
+          [100.55549, -0.55914],
+          [100.56017, -0.55733],
+          [100.56240, -0.55626],
+          [100.56128, -0.55391],
+          [100.56114, -0.55074],
+          [100.56280, -0.55014],
+          [100.57050, -0.54880],
+          [100.58056, -0.54770],
+          [100.58900, -0.54690]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "main_road",
+        "kelas": "jalan_nagari",
+        "nama": "Jl. Akses Selatan (Simawang–Piliang Bendang–Batulimbak)",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.57110, -0.56228],
+          [100.56949, -0.56648],
+          [100.56956, -0.57178],
+          [100.57107, -0.57584],
+          [100.57127, -0.58173],
+          [100.57100, -0.58486],
+          [100.57031, -0.58738],
+          [100.57032, -0.59000],
+          [100.57055, -0.59232],
+          [100.56960, -0.59515],
+          [100.56898, -0.59958]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Ombilin",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.55180, -0.55980]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Pincuran Gadang",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.55862, -0.56755]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Batulimbak",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.57056, -0.59263]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Padang Data",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.56280, -0.55014]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Koto Gadang",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.56868, -0.56044]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Baduih",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.58056, -0.54770]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Darek",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.57412, -0.56431]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "jorong_label",
+        "nama_jorong": "Piliang Bendang",
+        "status_data": "Sampel Awal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [100.57008, -0.57346]
+      }
+    }
+  ]
+}

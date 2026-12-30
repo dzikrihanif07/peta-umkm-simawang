@@ -1,0 +1,17 @@
+id,nama_tempat,kelompok,jorong,keterangan_singkat,alamat_patokan,latitude,longitude,google_maps_url,tampil_di_a0,status_data
+LM-001,Kantor Wali Nagari Simawang,Pemerintahan,Koto Gadang,Pusat administrasi dan pelayanan pemerintahan Nagari Simawang,"Jl. Utama Nagari Simawang, Jorong Koto Gadang",-0.56080,100.56910,"https://www.google.com/maps/search/?api=1&query=-0.56080,100.56910",Ya,Sampel Awal
+LM-002,Balai Kerapatan Adat Nagari (KAN) Simawang,Pemerintahan,Koto Gadang,Lembaga adat dan musyawarah niniak mamak nagari,"Kompleks Balai Nagari, Jorong Koto Gadang",-0.56125,100.56780,,Ya,Sampel Awal
+LM-003,Pasar Ombilin,Ekonomi,Ombilin,Pusat ekonomi dan perdagangan tepian Danau Singkarak,"Jl. Padang Panjang–Solok, Jorong Ombilin",-0.55965,100.55195,"https://www.google.com/maps/search/?api=1&query=-0.55965,100.55195",Ya,Sampel Awal
+LM-004,Masjid Raya Simawang (Masjid Jami'),Ibadah,Koto Gadang,Masjid bersejarah (1910) dan pusat ibadah utama nagari,"Pusat Jorong Koto Gadang, dekat Kantor Wali Nagari",-0.56210,100.57080,"https://www.google.com/maps/search/?api=1&query=-0.56210,100.57080",Ya,Sampel Awal
+LM-005,Masjid Raya Jihad,Ibadah,Ombilin,Masjid utama koridor Pasar Ombilin & tepian danau,"Jl. Padang Panjang–Solok, Jorong Ombilin",-0.56090,100.55290,,Ya,Sampel Awal
+LM-006,Masjid Amaliyah,Ibadah,Baduih,Masjid utama warga Jorong Baduih,Jl. Poros Jorong Baduih,-0.54790,100.58140,,Ya,Sampel Awal
+LM-007,Masjid Nurul Yaqin,Ibadah,Darek,Masjid utama warga Jorong Darek,Jl. Utama Jorong Darek,-0.56480,100.57540,,Ya,Sampel Awal
+LM-008,Mushalla Luak Payo,Ibadah,Pincuran Gadang,Mushalla utama dan tempat pengajian Jorong Pincuran Gadang,"Jorong Pincuran Gadang, dekat simpang surau",-0.56810,100.55820,,Tidak,Sampel Awal
+LM-009,Situs Megalit / Menhir Simawang,Sejarah & Budaya,Batulimbak,Cagar Budaya Nasional peninggalan tradisi megalitik,Kawasan perbukitan Jorong Batulimbak,-0.59140,100.57420,"https://www.google.com/maps/search/?api=1&query=-0.59140,100.57420",Ya,Sampel Awal
+LM-010,Prasasti Ombilin,Sejarah & Budaya,Ombilin,Situs bersejarah terkait kawasan Ombilin & tepian Singkarak,Sekitar Jembatan dan aliran Batang Ombilin,-0.55860,100.55790,,Ya,Sampel Awal
+LM-011,Makam Siti Jamilah,Sejarah & Budaya,Padang Data,Situs ziarah dan cagar sejarah lokal Nagari Simawang,"Jorong Padang Data, tepi jalan perbukitan",-0.54840,100.56390,,Ya,Sampel Awal
+LM-012,Kincia Kamba Tigo,Sejarah & Budaya,Piliang Bendang,Warisan teknologi tradisional kincir air kembar tiga,Aliran anak sungai Jorong Piliang Bendang,-0.57310,100.57490,,Ya,Sampel Awal
+LM-013,Pustu Simawang,Layanan Dasar,Koto Gadang,Puskesmas Pembantu pelayanan kesehatan masyarakat nagari,"Jl. Nagari Koto Gadang, dekat Kantor Wali Nagari",-0.56280,100.57170,,Ya,Sampel Awal
+LM-014,SDN 01 Simawang,Layanan Dasar,Ombilin,Sekolah dasar negeri koridor Ombilin,"Jl. Padang Panjang–Solok, Jorong Ombilin",-0.56230,100.55540,,Ya,Sampel Awal
+LM-015,SDN 08 Simawang,Layanan Dasar,Batulimbak,Sekolah dasar negeri melayani wilayah perbukitan selatan,Jalan nagari Jorong Batulimbak,-0.59360,100.57120,,Ya,Sampel Awal
+LM-016,SMPN Satu Atap Simawang,Layanan Dasar,Padang Data,Sekolah menengah pertama negeri Nagari Simawang,Jl. Nagari Jorong Padang Data,-0.55210,100.56120,,Ya,Sampel Awal

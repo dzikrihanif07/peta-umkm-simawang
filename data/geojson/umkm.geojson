@@ -1,0 +1,535 @@
+{
+    "type":  "FeatureCollection",
+    "name":  "umkm",
+    "features":  [
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-001",
+                                            "nama_usaha":  "RM & Restoran Angin Santai",
+                                            "kategori":  "Kuliner & Rumah Makan",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Pangek Sasau, Ikan Bilih Balado, Masakan Minang",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok, tepi Danau Singkarak Ombilin",
+                                            "latitude":  -0.5612,
+                                            "longitude":  100.55165,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56120,100.55165",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.55165,
+                                                              -0.5612
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-002",
+                                            "nama_usaha":  "RM Surya Indah",
+                                            "kategori":  "Kuliner & Rumah Makan",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Pangek Sasau Simawang, Gulai Ikan Danau",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok, dekat Jembatan Ombilin",
+                                            "latitude":  -0.56015,
+                                            "longitude":  100.55135,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56015,100.55135",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.55135,
+                                                              -0.56015
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-003",
+                                            "nama_usaha":  "Sentra Oleh-Oleh Pasar Ombilin",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Ikan Bilih Kering, Dakak-Dakak, Keripik Balado",
+                                            "alamat_patokan":  "Kawasan Pasar Ombilin, Jl. Padang Panjang–Solok",
+                                            "latitude":  -0.5593,
+                                            "longitude":  100.5526,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55930,100.55260",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5526,
+                                                              -0.5593
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-004",
+                                            "nama_usaha":  "Usaha Pangek Sasau Uni Nani",
+                                            "kategori":  "Kuliner & Rumah Makan",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Pangek Sasau Khas Simawang, Samba lado tanak",
+                                            "alamat_patokan":  "Simpang Pasar Ombilin arah Kantor Wali Nagari",
+                                            "latitude":  -0.56175,
+                                            "longitude":  100.5535,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56175,100.55350",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5535,
+                                                              -0.56175
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-005",
+                                            "nama_usaha":  "Olahan Ikan Bilih Tepi Danau",
+                                            "kategori":  "Olahan Perikanan & Tani",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Ikan Bilih Goreng, Ikan Bilih Asin & Kemasan",
+                                            "alamat_patokan":  "Tepian timur Danau Singkarak, Jorong Ombilin",
+                                            "latitude":  -0.5634,
+                                            "longitude":  100.5547,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56340,100.55470",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5547,
+                                                              -0.5634
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-006",
+                                            "nama_usaha":  "Homestay & Dermaga Wisata Ombilin",
+                                            "kategori":  "Penginapan & Wisata",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Penginapan tepi danau, sewa perahu wisata",
+                                            "alamat_patokan":  "Jl. Tepian Danau Singkarak selatan Pasar Ombilin",
+                                            "latitude":  -0.5648,
+                                            "longitude":  100.5553,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56480,100.55530",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5553,
+                                                              -0.5648
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-007",
+                                            "nama_usaha":  "Bengkel Motor Berkah Jaya",
+                                            "kategori":  "Jasa & Lainnya",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Ombilin",
+                                            "produk_utama":  "Servis sepeda motor, tambal ban, oli",
+                                            "alamat_patokan":  "Jl. Padang Panjang–Solok utara Pasar Ombilin",
+                                            "latitude":  -0.5579,
+                                            "longitude":  100.5498,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55790,100.54980",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5498,
+                                                              -0.5579
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-008",
+                                            "nama_usaha":  "Produksi Keripik & Rangginang Pincuran",
+                                            "kategori":  "Olahan Perikanan & Tani",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Pincuran Gadang",
+                                            "produk_utama":  "Rangginang pulut, keripik ubi balado, kue kering",
+                                            "alamat_patokan":  "Jalan utama Jorong Pincuran Gadang, dekat surau",
+                                            "latitude":  -0.5671,
+                                            "longitude":  100.5579,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56710,100.55790",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5579,
+                                                              -0.5671
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-009",
+                                            "nama_usaha":  "Warung Harian Mak Etek",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Pincuran Gadang",
+                                            "produk_utama":  "Sembako, kebutuhan harian, gas elpiji",
+                                            "alamat_patokan":  "Simpang Tiga Jorong Pincuran Gadang",
+                                            "latitude":  -0.5688,
+                                            "longitude":  100.5597,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56880,100.55970",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5597,
+                                                              -0.5688
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-010",
+                                            "nama_usaha":  "Kopi & Hasil Kebun Batulimbak",
+                                            "kategori":  "Olahan Perikanan & Tani",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Batulimbak",
+                                            "produk_utama":  "Kopi bubuk sangrai, kulit manis, cengkeh kering",
+                                            "alamat_patokan":  "Jalur perbukitan Jorong Batulimbak",
+                                            "latitude":  -0.5908,
+                                            "longitude":  100.5718,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.59080,100.57180",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5718,
+                                                              -0.5908
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-011",
+                                            "nama_usaha":  "Gazebo Wisata Panorama Batulimbak",
+                                            "kategori":  "Penginapan & Wisata",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Batulimbak",
+                                            "produk_utama":  "Wisata pandang Danau Singkarak, kedai kopi",
+                                            "alamat_patokan":  "Puncak jalan tanjakan Jorong Batulimbak",
+                                            "latitude":  -0.5948,
+                                            "longitude":  100.5698,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.59480,100.56980",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5698,
+                                                              -0.5948
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-012",
+                                            "nama_usaha":  "Kedai Harian & Pulsa Buk Ida",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Batulimbak",
+                                            "produk_utama":  "Kebutuhan dapur harian, pulsa, token listrik",
+                                            "alamat_patokan":  "Dekat SDN di Jorong Batulimbak",
+                                            "latitude":  -0.5929,
+                                            "longitude":  100.5732,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.59290,100.57320",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5732,
+                                                              -0.5929
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-013",
+                                            "nama_usaha":  "Kerajinan Anyaman Pandan Padang Data",
+                                            "kategori":  "Kerajinan & Produksi",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Padang Data",
+                                            "produk_utama":  "Tikar pandan, bakul anyaman, tas lokal",
+                                            "alamat_patokan":  "Lingkungan Balai Adat Jorong Padang Data",
+                                            "latitude":  -0.5492,
+                                            "longitude":  100.5618,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.54920,100.56180",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5618,
+                                                              -0.5492
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-014",
+                                            "nama_usaha":  "Gilingan Padi & Beras Lokal Padang Data",
+                                            "kategori":  "Olahan Perikanan & Tani",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Padang Data",
+                                            "produk_utama":  "Beras kampung asli, dedak ternak",
+                                            "alamat_patokan":  "Pinggir sawah utama Jorong Padang Data",
+                                            "latitude":  -0.5515,
+                                            "longitude":  100.5646,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55150,100.56460",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5646,
+                                                              -0.5515
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-015",
+                                            "nama_usaha":  "Usaha Mebel & Kusen Kayu Simawang",
+                                            "kategori":  "Kerajinan & Produksi",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Koto Gadang",
+                                            "produk_utama":  "Kusen pintu/jendela, kursi, meja kayu lokal",
+                                            "alamat_patokan":  "Dekat simpang Kantor Wali Nagari, Koto Gadang",
+                                            "latitude":  -0.5596,
+                                            "longitude":  100.5674,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.55960,100.56740",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5674,
+                                                              -0.5596
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-016",
+                                            "nama_usaha":  "Kedai Kopi & Gorengan Simpang Balai",
+                                            "kategori":  "Kuliner & Rumah Makan",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Koto Gadang",
+                                            "produk_utama":  "Teh talua, kopi susu, lontong sayur, gorengan",
+                                            "alamat_patokan":  "Seberang Masjid Raya Simawang, Koto Gadang",
+                                            "latitude":  -0.5616,
+                                            "longitude":  100.5701,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56160,100.57010",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5701,
+                                                              -0.5616
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-017",
+                                            "nama_usaha":  "Usaha Jahit & Permak Pakaian Rahma",
+                                            "kategori":  "Jasa & Lainnya",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Koto Gadang",
+                                            "produk_utama":  "Jahit busana muslim, seragam sekolah, permak",
+                                            "alamat_patokan":  "Jl. Nagari Koto Gadang, dekat Pustu",
+                                            "latitude":  -0.5629,
+                                            "longitude":  100.5682,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56290,100.56820",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5682,
+                                                              -0.5629
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-018",
+                                            "nama_usaha":  "Produksi Gula Aren & Pisang Salai Baduih",
+                                            "kategori":  "Olahan Perikanan & Tani",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Baduih",
+                                            "produk_utama":  "Gula aren cetak, pisang salai asap, madu lokal",
+                                            "alamat_patokan":  "Jl. Poros Jorong Baduih arah perbukitan",
+                                            "latitude":  -0.5469,
+                                            "longitude":  100.5792,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.54690,100.57920",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5792,
+                                                              -0.5469
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-019",
+                                            "nama_usaha":  "Warung Kelontong Pak Datuak",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Baduih",
+                                            "produk_utama":  "Barang harian, beras eceran, jajanan anak",
+                                            "alamat_patokan":  "Dekat Masjid Amaliyah, Jorong Baduih",
+                                            "latitude":  -0.5488,
+                                            "longitude":  100.5831,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.54880,100.58310",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5831,
+                                                              -0.5488
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-020",
+                                            "nama_usaha":  "Konveksi & Sulaman Bordir Darek",
+                                            "kategori":  "Kerajinan & Produksi",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Darek",
+                                            "produk_utama":  "Mukena bordir, selendang Minang, baju kurung",
+                                            "alamat_patokan":  "Kawasan permukiman atas Jorong Darek",
+                                            "latitude":  -0.5639,
+                                            "longitude":  100.5768,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56390,100.57680",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5768,
+                                                              -0.5639
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-021",
+                                            "nama_usaha":  "Pangkas Rambut & Servis Elektronik Darek",
+                                            "kategori":  "Jasa & Lainnya",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Darek",
+                                            "produk_utama":  "Pangkas rambut, servis kipas & rice cooker",
+                                            "alamat_patokan":  "Simpang Masjid Nurul Yaqin, Jorong Darek",
+                                            "latitude":  -0.5656,
+                                            "longitude":  100.5792,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.56560,100.57920",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5792,
+                                                              -0.5656
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-022",
+                                            "nama_usaha":  "Oleh-Oleh Kerupuk Kulit & Ikan Kering Piliang",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Ya",
+                                            "jorong":  "Piliang Bendang",
+                                            "produk_utama":  "Kerupuk kulit sapi, dendeng balado kemasan",
+                                            "alamat_patokan":  "Jalan nagari Jorong Piliang Bendang",
+                                            "latitude":  -0.5741,
+                                            "longitude":  100.5719,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.57410,100.57190",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5719,
+                                                              -0.5741
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "id":  "UMKM-023",
+                                            "nama_usaha":  "Warung Harian Simpang Bendang",
+                                            "kategori":  "Toko & Oleh-Oleh",
+                                            "tampil_di_a0":  "Tidak",
+                                            "jorong":  "Piliang Bendang",
+                                            "produk_utama":  "Kebutuhan harian, minuman dingin, gas",
+                                            "alamat_patokan":  "Simpang jalan selatan Piliang Bendang",
+                                            "latitude":  -0.5762,
+                                            "longitude":  100.5734,
+                                            "google_maps_url":  "https://www.google.com/maps/search/?api=1&query=-0.57620,100.57340",
+                                            "status_data":  "Sampel Awal"
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              100.5734,
+                                                              -0.5762
+                                                          ]
+                                      }
+                     }
+                 ]
+}
