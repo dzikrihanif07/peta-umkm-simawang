@@ -11,8 +11,9 @@
 
   var CONFIG = {
     app: {
-      title: 'Peta UMKM Nagari Simawang',
-      subtitle: 'Kec. Rambatan, Kab. Tanah Datar, Sumatera Barat',
+      eyebrow: 'ATLAS TANAH DATAR',
+      title: 'Nagari Simawang',
+      subtitle: 'Kec. Rambatan · Tanah Datar · Sumatera Barat',
       mobileQuery: '(max-width: 1023px)',
       desktopBreakpoint: 1024
     },
@@ -38,7 +39,8 @@
       umkm: 'data/geojson/umkm.geojson',
       landmarks: 'data/geojson/landmarks.geojson',
       boundary: 'data/geojson/simawang-boundary.geojson',
-      contours: 'data/geojson/simawang-contours.geojson'
+      contours: 'data/geojson/simawang-contours.geojson',
+      atlas: 'data/geojson/rambatan-atlas.geojson'
     },
 
     // Daftar baku 8 Jorong di Nagari Simawang

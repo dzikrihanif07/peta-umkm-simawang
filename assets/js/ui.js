@@ -21,6 +21,14 @@
     var isFeatured = isUmkm && p.tampil_di_a0 === 'Ya';
     var isSelected = rec.id === selectedId;
 
+    var distHtml = '';
+    if (typeof rec.distanceKm === 'number' && isFinite(rec.distanceKm)) {
+      var distTxt = rec.distanceKm < 1
+        ? Math.round(rec.distanceKm * 1000) + ' m'
+        : rec.distanceKm.toFixed(2).replace('.', ',') + ' km';
+      distHtml = '<span class="dist-pill">' + esc(distTxt) + '</span>';
+    }
+
     return (
       '<button type="button" class="location-card' + (isSelected ? ' is-selected' : '') + '" data-record-id="' + esc(rec.id) + '">' +
         '<span class="card-icon ' + (isUmkm ? 'is-umkm' : 'is-landmark') + (isFeatured ? ' is-featured' : '') + '" style="background:' + esc(color) + ';">' +
@@ -31,6 +39,7 @@
           '<span class="card-title-row">' +
             '<span class="card-name">' + esc(name || '-') + '</span>' +
             (isFeatured ? '<span class="badge-featured">&#9733; Unggulan</span>' : '') +
+            distHtml +
           '</span>' +
           '<span class="card-meta-row">' +
             '<span class="cat-pill" style="background:' + esc(softBg) + ';color:' + esc(color) + ';">' + esc(badgeText || '-') + '</span>' +
@@ -319,6 +328,48 @@
 
     var previewBanner = document.getElementById('previewBanner');
     var loadingOverlay = document.getElementById('mapLoading');
+
+    // Atlas Scope & Nearest GPS Controls
+    var scopeButtons = Array.prototype.slice.call(document.querySelectorAll('[data-scope]'));
+    var nearestBtnDesktop = document.getElementById('nearestSortBtn');
+    var nearestBtnMobile = document.getElementById('mobileNearestSortBtn');
+    var nearestHint = document.getElementById('nearestHint');
+    var atlasLegendToggle = document.getElementById('atlasLegendToggle');
+    var atlasLegendBody = document.getElementById('atlasLegendBody');
+
+    function setScopeActive(scope) {
+      scopeButtons.forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-scope') === scope);
+      });
+    }
+
+    scopeButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var nextScope = btn.getAttribute('data-scope');
+        setScopeActive(nextScope);
+        if (handlers.onScopeChange) handlers.onScopeChange(nextScope);
+      });
+    });
+
+    function setNearestActive(active, hintText) {
+      if (nearestBtnDesktop) nearestBtnDesktop.classList.toggle('active', Boolean(active));
+      if (nearestBtnMobile) nearestBtnMobile.classList.toggle('active', Boolean(active));
+      if (nearestHint && hintText) nearestHint.textContent = hintText;
+    }
+
+    function onNearestClick() {
+      if (handlers.onToggleNearest) handlers.onToggleNearest();
+    }
+    if (nearestBtnDesktop) nearestBtnDesktop.addEventListener('click', onNearestClick);
+    if (nearestBtnMobile) nearestBtnMobile.addEventListener('click', onNearestClick);
+
+    if (atlasLegendToggle && atlasLegendBody) {
+      atlasLegendToggle.addEventListener('click', function () {
+        var collapsed = atlasLegendBody.classList.toggle('hidden');
+        atlasLegendToggle.textContent = collapsed ? '+' : '\u2212';
+        atlasLegendToggle.setAttribute('aria-expanded', String(!collapsed));
+      });
+    }
 
     var categories = Object.keys(CFG.umkmCategories);
     populateSelectOptions(jorongDesktop, 'Semua Jorong (8)', CFG.jorongs);
@@ -677,7 +728,9 @@
       render: render,
       setPreviewBannerVisible: setPreviewBannerVisible,
       setLoading: setLoading,
-      showMobileDetail: showMobileDetail
+      showMobileDetail: showMobileDetail,
+      setScopeActive: setScopeActive,
+      setNearestActive: setNearestActive
     };
   }
 

@@ -50,12 +50,9 @@ if ([string]::IsNullOrWhiteSpace($UmkmCsv)) {
 if ([string]::IsNullOrWhiteSpace($LandmarksCsv)) {
     $LandmarksCsv = Join-Path $RepoRoot 'data\master\landmarks.csv'
 }
-if ([string]::IsNullOrWhiteSpace($BoundaryGeoJson)) {
-    $BoundaryGeoJson = Join-Path $RepoRoot 'data\geojson\simawang-boundary.geojson'
-}
-if ([string]::IsNullOrWhiteSpace($ContoursGeoJson)) {
-    $ContoursGeoJson = Join-Path $RepoRoot 'data\geojson\simawang-contours.geojson'
-}
+$BoundaryGeoJson = if ([string]::IsNullOrWhiteSpace($BoundaryGeoJson)) { Join-Path $RepoRoot 'data\geojson\simawang-boundary.geojson' } else { $BoundaryGeoJson }
+$ContoursGeoJson = if ([string]::IsNullOrWhiteSpace($ContoursGeoJson)) { Join-Path $RepoRoot 'data\geojson\simawang-contours.geojson' } else { $ContoursGeoJson }
+$AtlasGeoJson = Join-Path $RepoRoot 'data\geojson\rambatan-atlas.geojson'
 if ([string]::IsNullOrWhiteSpace($OutputDir)) {
     $OutputDir = Join-Path $RepoRoot 'data\geojson'
 }
@@ -552,12 +549,18 @@ $landmarkJsonText = ConvertTo-CleanJson -Object $landmarkGeoJsonObj -Depth 15
 [System.IO.File]::WriteAllText($umkmOutPath, $umkmJsonText + "`n", $Utf8NoBom)
 [System.IO.File]::WriteAllText($landmarkOutPath, $landmarkJsonText + "`n", $Utf8NoBom)
 
+$atlasObj = $null
+if (Test-Path -LiteralPath $AtlasGeoJson -PathType Leaf) {
+    $atlasObj = ([System.IO.File]::ReadAllText($AtlasGeoJson, [System.Text.Encoding]::UTF8)) | ConvertFrom-Json
+}
+
 # Susun bundle-data.js agar index.html bekerja via file:// maupun HTTP
 $bundleObj = [ordered]@{
     umkm      = $umkmGeoJsonObj
     landmarks = $landmarkGeoJsonObj
     boundary  = $boundaryObj
     contours  = $contoursObj
+    atlas     = $atlasObj
 }
 $bundleJsonText = ConvertTo-CleanJson -Object $bundleObj -Depth 20 -Compress
 $bundleJsContent = "// Dibuat otomatis oleh scripts/build-geojson.ps1 — jangan diedit manual.`n" +

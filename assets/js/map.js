@@ -152,7 +152,11 @@
     }
 
     // Pane khusus agar hierarki tumpukan selalu tegas:
-    // labelsPane (450) < landmarkPane (580) < umkmPane (640) < popupPane (700)
+    // atlasPane (380) < labelsPane (450) < landmarkPane (580) < umkmPane (640) < popupPane (700)
+    var atlasPane = map.createPane('atlasPane');
+    atlasPane.style.zIndex = 380;
+    atlasPane.style.pointerEvents = 'none';
+
     var labelsPane = map.createPane('labelsPane');
     labelsPane.style.zIndex = 450;
     labelsPane.style.pointerEvents = 'none';
@@ -188,12 +192,37 @@
 
     // State layer
     var currentBasemapId = 'jalan';
+    var currentScope = 'simawang';
     var activeTileGroup = L.layerGroup().addTo(map);
+    var atlasKecamatanLayer = L.layerGroup().addTo(map);
+    var atlasNeighborsLayer = L.layerGroup();
+    var atlasSimawangPillLayer = L.layerGroup().addTo(map);
+    var rambatanPolys = [];
+    var rambatanBounds = null;
     var boundaryLayerSubtle = L.layerGroup().addTo(map);
     var boundaryLayerProminent = L.layerGroup();
     var subtleBoundaryPolys = [];
     var contourLayer = L.layerGroup();
     var landmarkLayer = L.layerGroup().addTo(map);
+
+    // Live coordinate readout & jarak dari Khatulistiwa (kiri bawah)
+    var coordEl = document.getElementById('coordReadout');
+    function updateCoordReadout(latlng) {
+      if (!coordEl || !latlng) return;
+      var lat = latlng.lat;
+      var lng = latlng.lng;
+      var ns = lat < 0 ? 'LS' : 'LU';
+      var ew = lng < 0 ? 'BB' : 'BT';
+      var eqKm = (Math.abs(lat) * 111.32).toFixed(1).replace('.', ',');
+      var eqDir = lat < 0 ? 'Selatan' : 'Utara';
+      coordEl.textContent =
+        Math.abs(lat).toFixed(5) + '\u00B0 ' + ns + ', ' +
+        Math.abs(lng).toFixed(5) + '\u00B0 ' + ew + ' \u00B7 ' +
+        eqKm + ' km ' + eqDir + ' Khatulistiwa';
+    }
+    map.on('mousemove', function (e) { updateCoordReadout(e.latlng); });
+    map.on('moveend', function () { updateCoordReadout(map.getCenter()); });
+    updateCoordReadout(map.getCenter());
     var clusterGroup = L.markerClusterGroup({
       clusterPane: 'umkmPane',
       showCoverageOnHover: false,
@@ -535,19 +564,90 @@
           fillOpacity: 0.03
         };
       } else {
-        // Jalan & Topografi
+        // Jalan & Topografi — tampilan Atlas berbayang biru-slate lembut + garis putus-putus tegas
         style = {
-          color: '#1f4e43',
+          color: '#1e3a5f',
           weight: 2.8,
-          dashArray: '8,5',
-          opacity: 0.92,
-          fillColor: '#1f4e43',
-          fillOpacity: 0.04
+          dashArray: '7,5',
+          opacity: 0.94,
+          fillColor: '#4E79A7',
+          fillOpacity: currentScope === 'rambatan' ? 0.34 : 0.20
         };
       }
       subtleBoundaryPolys.forEach(function (layer) {
         layer.setStyle(style);
       });
+      var isSat = basemapId === 'satelit';
+      rambatanPolys.forEach(function (layer) {
+        layer.setStyle({
+          color: isSat ? '#93C5FD' : '#1f4e43',
+          weight: currentScope === 'rambatan' ? 2.4 : 1.6,
+          dashArray: '6,5',
+          opacity: currentScope === 'rambatan' ? 0.9 : 0.55,
+          fillColor: '#4D8B7A',
+          fillOpacity: isSat ? 0.04 : (currentScope === 'rambatan' ? 0.18 : 0.08)
+        });
+      });
+    }
+
+    function loadAtlas(geojson) {
+      atlasKecamatanLayer.clearLayers();
+      atlasNeighborsLayer.clearLayers();
+      rambatanPolys = [];
+      rambatanBounds = null;
+      if (!geojson || !Array.isArray(geojson.features)) return;
+
+      geojson.features.forEach(function (feat) {
+        if (!feat || !feat.geometry) return;
+        var props = feat.properties || {};
+        if (props.type === 'kecamatan_boundary') {
+          var kecPoly = L.geoJSON(feat, {
+            pane: 'atlasPane',
+            interactive: false,
+            style: {
+              color: '#1f4e43',
+              weight: 1.6,
+              dashArray: '6,5',
+              opacity: 0.55,
+              fillColor: '#4D8B7A',
+              fillOpacity: 0.08
+            }
+          }).addTo(atlasKecamatanLayer);
+          rambatanPolys.push(kecPoly);
+          try {
+            rambatanBounds = kecPoly.getBounds().pad(0.08);
+          } catch (e) {}
+        } else if (props.type === 'neighbor_nagari_label' && feat.geometry.type === 'Point') {
+          var c = feat.geometry.coordinates;
+          if (Array.isArray(c) && c.length >= 2) {
+            L.marker([c[1], c[0]], {
+              pane: 'labelsPane',
+              interactive: false,
+              icon: L.divIcon({
+                className: 'atlas-neighbor-label',
+                html: '<span class="atlas-neighbor-pill">' + escapeHtml(props.nama || '') + '</span>',
+                iconSize: [0, 0]
+              })
+            }).addTo(atlasNeighborsLayer);
+          }
+        }
+      });
+      applySubtleBoundaryStyle(currentBasemapId);
+    }
+
+    function setScope(scope) {
+      currentScope = scope === 'rambatan' ? 'rambatan' : 'simawang';
+      if (currentScope === 'rambatan') {
+        if (!map.hasLayer(atlasNeighborsLayer)) map.addLayer(atlasNeighborsLayer);
+        if (!map.hasLayer(atlasSimawangPillLayer)) map.addLayer(atlasSimawangPillLayer);
+        if (rambatanBounds && rambatanBounds.isValid()) {
+          map.flyToBounds(rambatanBounds, { padding: getFitPadding(), duration: 0.7 });
+        }
+      } else {
+        if (map.hasLayer(atlasNeighborsLayer)) map.removeLayer(atlasNeighborsLayer);
+        map.flyToBounds(simawangBounds, { padding: getFitPadding(), duration: 0.65 });
+      }
+      applySubtleBoundaryStyle(currentBasemapId);
     }
 
     setBasemap('jalan');
@@ -570,15 +670,29 @@
           var subtlePoly = L.geoJSON(feat, {
             interactive: false,
             style: {
-              color: '#1f4e43',
+              color: '#1e3a5f',
               weight: 2.8,
-              dashArray: '8,5',
-              opacity: 0.92,
-              fillColor: '#1f4e43',
-              fillOpacity: 0.04
+              dashArray: '7,5',
+              opacity: 0.94,
+              fillColor: '#4E79A7',
+              fillOpacity: 0.20
             }
           }).addTo(boundaryLayerSubtle);
           subtleBoundaryPolys.push(subtlePoly);
+
+          atlasSimawangPillLayer.clearLayers();
+          try {
+            var polyCenter = subtlePoly.getBounds().getCenter();
+            L.marker(polyCenter, {
+              pane: 'labelsPane',
+              interactive: false,
+              icon: L.divIcon({
+                className: 'atlas-nagari-pill-wrap',
+                html: '<span class="atlas-nagari-pill">Nagari Simawang</span>',
+                iconSize: [0, 0]
+              })
+            }).addTo(atlasSimawangPillLayer);
+          } catch (e) {}
 
           L.geoJSON(feat, {
             interactive: false,
@@ -893,13 +1007,16 @@
     return {
       map: map,
       loadBoundary: loadBoundary,
+      loadAtlas: loadAtlas,
       loadContours: loadContours,
       renderMarkers: renderMarkers,
       focusRecord: focusRecord,
       flyToJorong: flyToJorong,
+      setScope: setScope,
       resetView: resetView,
       setBasemap: setBasemap,
       getBasemapId: function () { return currentBasemapId; },
+      getCenterLatLng: function () { var c = map.getCenter(); return { lat: c.lat, lng: c.lng }; },
       invalidate: invalidate,
       clearHighlight: function () { setMarkerHighlight(null); },
       buildDetailHtml: buildDetailHtml
